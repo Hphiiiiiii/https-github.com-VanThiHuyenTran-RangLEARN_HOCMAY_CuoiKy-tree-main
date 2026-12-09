@@ -1,0 +1,13 @@
+﻿Branch,Model,Accuracy (%),Precision (%),Recall (%),F1-Weighted (%),F1-Macro (%)
+Static,Gaussian_NB,47.81,47.49,47.81,44.93,43.64
+Static,Decision_Tree,39.44,43.97,39.44,35.57,34.87
+Static,kNN,62.55,66.89,62.55,62.18,61.83
+Static,AdaBoost,35.06,27.78,35.06,28.81,28.94
+Static,Random_Forest,66.93,76.79,66.93,66.96,66.91
+Static,XGBoost,65.34,70.97,65.34,64.75,65.01
+Static,SVM,66.93,76.47,66.93,66.41,67.02
+Static,ANN_MLP,67.73,74.99,67.73,67.24,66.83
+Dynamic,LSTM,9.09,1.01,9.09,1.82,1.82
+Dynamic,RNN_Baseline,9.09,1.14,9.09,2.02,2.02
+Dynamic,SVM_Seq,9.09,0.83,9.09,1.52,1.52
+Dynamic,XGBoost_Seq,9.09,0.83,9.09,1.52,1.52

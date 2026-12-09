@@ -12,7 +12,7 @@ data:
   static_frame_stride: 3      # Lấy cách 3 frame cho video tĩnh
   dynamic_seq_length: 30      # Cố định 30 frame cho mỗi mẫu động
   min_detection_conf: 0.5
-  test_persons: ["Phi"]       # Người thuộc tập Test độc lập (còn lại vào Train/Val)
+  test_persons: ["DATAMAU"]       # Người thuộc tập Test độc lập (còn lại vào Train/Val)
   random_seed: 42
 
 training:

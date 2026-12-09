@@ -4,6 +4,14 @@ import time
 import yaml
 import cv2
 import mediapipe as mp
+import cv2
+
+# Thêm cv2.CAP_DSHOW trên Windows để nhận độ phân giải và lấy nét tốt hơn
+cap = cv2.VideoCapture(0, cv2.CAP_DSHOW)
+
+cap.set(cv2.CAP_PROP_FRAME_WIDTH, 1280)
+cap.set(cv2.CAP_PROP_FRAME_HEIGHT, 720)
+cap.set(cv2.CAP_PROP_AUTOFOCUS, 1)  # Bật tự động lấy nét (nếu cam hỗ trợ)
 
 
 def load_configs():
